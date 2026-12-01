@@ -10,9 +10,10 @@
 
 | Project | Description |
 | :--- | :--- |
+| **[預約簿 Bookdex](https://bookdex.cc/)** (co-funder) | 健身工作室與美容美體店的線上預約系統。會員線上預約、堂數自動扣抵、LINE 通知，還有自己的形象網站。 |
+| **[神機喵算 Meowgic Snap](https://meowgic-snap.agnes-kao.cc/)** | 「幫你算兌 Money Snap - 兌幣計算機」增強版！增加登入，幫您記錄兩年內的兌換明細！ |
 | **[幫你算兌 Money Snap - 兌幣計算機](https://tzuchienkao.github.io/money-snap)** | 每月發薪換鈔算到頭痛？「幫你算兌 Money Snap - 兌幣計算機」讓你快速完成面額拆解！ |
 | **[freelance](https://github.com/tzuchienkao/freelance)** | 利用下班之餘或是假日的時間接案 |
-| **[f2e-exam](https://github.com/tzuchienkao/f2e-exam)** | 各類前端程式練習及前端面試考試題目 |
 
 ---
 
