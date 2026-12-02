@@ -20,8 +20,8 @@
 ### ✐☡ 近期文章
 
 <!-- BLOG-POST-LIST:START -->
+- [從草圖到實作：Claude Design 與 Claude Code 的雙向對齊](https://tzuchienkao.github.io/tzuchienkao/2026/09/11/wireframe-claude-design-claude-code.html) (`2026-09-11`)
 - [共同開發的 AI 專案無法正常啟動](https://tzuchienkao.github.io/tzuchienkao/2026/09/09/co-project-migration-conflict.html) (`2026-09-09`)
 - [從 GitHub Pages 到 Cloudflare Pages：嘗試新工具與雙平台建置](https://tzuchienkao.github.io/tzuchienkao/2026/08/29/static-pages.html) (`2026-08-29`)
 - [三度參與 TUA 年會：在環環相扣的齒輪中，看見現場執行與 AI 的交會](https://tzuchienkao.github.io/tzuchienkao/2026/08/23/2026-tua-annual.html) (`2026-08-23`)
-- [當需求開始變複雜，我讓 Claude 開了三個 Subagent 分頭行動](https://tzuchienkao.github.io/tzuchienkao/2026/08/22/claude-subagents.html) (`2026-08-22`)
-- [當我接手了一個夥伴用 AI 蓋好的專案](https://tzuchienkao.github.io/tzuchienkao/2026/08/21/claude-repository.html) (`2026-08-21`)<!-- BLOG-POST-LIST:END -->
+- [當需求開始變複雜，我讓 Claude 開了三個 Subagent 分頭行動](https://tzuchienkao.github.io/tzuchienkao/2026/08/22/claude-subagents.html) (`2026-08-22`)<!-- BLOG-POST-LIST:END -->
